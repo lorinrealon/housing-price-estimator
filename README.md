@@ -21,5 +21,5 @@ ___
 ---
 
 ## Live Demo Link
-[House Pricing Estimator](https://customer-churn-revenue-dashboard-st.streamlit.app/)
+[House Pricing Estimator](https://housing-price-estimator-lere8emjvulecghllwhvoy.streamlit.app/)
 
