@@ -2,8 +2,6 @@
 
 A Streamlit web app that estimates the median house price of a California neighborhood from its median income, median house age, average rooms and bedrooms per house, population, average occupancy per house, latitude, and longitude. It uses a Decision Tree regression model trained on the California Housing dataset (1990 US Census) and includes a tab for exploring the data behind it, with price tiers, average price by income level, and an income vs. price scatter plot.
 
----
-
 ## Business Problem
 
 House prices depend on many factors at once, including income, housing characteristics, and location. This project asks two questions:
@@ -12,8 +10,6 @@ House prices depend on many factors at once, including income, housing character
 2. Which factors are most closely linked to price?
 
 To answer them, I cleaned the data (removing 145 extreme outliers, about 0.70% of 20,640 neighborhoods), analyzed it with SQL and charts, and compared two regression models.
-
----
 
 ## Key Findings
 
@@ -38,12 +34,8 @@ MAE is in units of $100,000, so the Decision Tree's predictions are off by about
 * The model leaves about 32% of the variation in price unexplained.
 * The dataset comes from the 1990 US Census, so the prices are not current.
 
-___
-
 ## Screenshot
 ![House Pricing Estimator Preview](assets/dashboard-preview.png)
-
----
 
 ## Live Demo Link
 [House Pricing Estimator](https://housing-price-estimator-lere8emjvulecghllwhvoy.streamlit.app/)
